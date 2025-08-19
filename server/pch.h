@@ -1,0 +1,20 @@
+#pragma once
+#include <iostream>
+#include <set>
+#include <map>
+#include <thread>
+#include <mutex>
+#include <condition_variable>
+#include <chrono>
+#include <functional>
+#define _WINSOCK_DEPRECATED_NO_WARNINGS
+#include <WinSock2.h>
+#include <WS2tcpip.h>
+#include "threadpool.h"
+#include "mysqlx/xdevapi.h"
+
+using mysqlx::Session;
+using mysqlx::Schema;
+using mysqlx::Row;
+using mysqlx::RowResult;
+using mysqlx::Table;

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../res/chat_videochat.png</file>
+        <file>../res/menu_remove.png</file>
+    </qresource>
+</RCC>

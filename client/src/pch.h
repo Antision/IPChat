@@ -1,0 +1,59 @@
+#ifndef PCH_H
+#define PCH_H
+#include <mutex>
+#include <iostream>
+#include <thread>
+#include <condition_variable>
+#include <functional>
+#include <functional>
+#include <semaphore>
+#include <map>
+#include "gear.h"
+#ifdef WIN32
+#include <windows.h>
+#include <dwmapi.h>
+#endif
+
+#include <QWidget>
+#include <QListView>
+#include <QStyledItemDelegate>
+#include <QMenu>
+#include <QLabel>
+#include <QHBoxLayout>
+#include <QVBoxLayout>
+#include <QDialog>
+#include <QInputDialog>
+#include <QMessageBox>
+#include <QMimeData>
+#include <QString>
+#include <QList>
+#include <QFile>
+#include <QTimer>
+#include <QThread>
+#include <QPainter>
+#include <QJsonObject>
+#include <QJsonDocument>
+#include <QJsonArray>
+#include <QRegularExpression>
+#include <QStringListModel>
+#include <QTcpSocket>
+#include <QUdpSocket>
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QAbstractTextDocumentLayout>
+#include <QPlainTextEdit>
+#include <QGraphicsEffect>
+#include <QPropertyAnimation>
+#include <QScrollBar>
+#include <QDebug>
+#define __STDC_CONSTANT_MACROS
+extern "C"{
+#include <SDL3/SDL.h>
+#include <libavdevice/avdevice.h>
+#include <libavformat/avformat.h>
+#include <libavcodec/avcodec.h>
+#include <libswscale/swscale.h>
+#include <libavutil/imgutils.h>
+}
+
+#endif // PCH_H
